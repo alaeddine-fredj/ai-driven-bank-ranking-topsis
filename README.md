@@ -13,7 +13,7 @@ The project is divided into two main streams:
 
 ---
 
-# 🔎 Stream 1 – News Scraping & Database Storage
+# 🔎 Stream 1 - News Scraping & Database Storage
 
 ### 🎯 Objective
 Collect news articles related to selected African banks and store them in a MongoDB database.
@@ -39,19 +39,19 @@ Collect news articles related to selected African banks and store them in a Mong
 
 ---
 
-# 🧠 Stream 2 – NLP, Fake News Detection & Financial Sentiment
+# 🧠 Stream 2 - NLP, Fake News Detection & Financial Sentiment
 
 ### 🎯 Objective
 Analyze collected articles and evaluate each bank using quantitative criteria.
 
-### 🔹 Step 1 – Text Cleaning & Preprocessing
+### 🔹 Step 1 - Text Cleaning & Preprocessing
 - Lowercasing
 - Stopword removal (NLTK)
 - Lemmatization (SpaCy)
 - Language detection
 - Automatic translation to English
 
-### 🔹 Step 2 – Fake News Detection
+### 🔹 Step 2 - Fake News Detection
 Using a zero-shot classification model:
 
 - Model: `MoritzLaurer/deberta-v3-large-zeroshot-v2.0`
@@ -60,7 +60,7 @@ Using a zero-shot classification model:
 
 Only **real news articles** are retained for decision analysis.
 
-### 🔹 Step 3 – Financial Sentiment Analysis
+### 🔹 Step 3 - Financial Sentiment Analysis
 Articles are classified into:
 
 - Positive financial sentiment
@@ -130,7 +130,7 @@ python -m spacy download en_core_web_sm
 - NLP preprocessing pipeline
 - Zero-shot classification
 - Financial sentiment modeling
-- Multi-criteria decision-making (MCDM)
+- Multi-criteria decision-making
 - Application of TOPSIS in decision theory
 
 ---
